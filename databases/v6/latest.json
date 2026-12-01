@@ -1,7 +1,7 @@
 {
   "status": "active",
   "schemaVersion": "v6.1.10",
-  "built": "2026-11-29T06:20:13Z",
-  "path": "https://github.com/purringfish/grype-mirror-lol/releases/download/v6.1.10/vulnerability-db_v6.1.10_2026-11-29T00.23.45Z_1795933213.tar.zst",
-  "checksum": "sha256:93ca664d02b2896bfcd4bc85859d15898d306760c6c156d192fccd3b06d93f23"
+  "built": "2026-12-01T06:28:10Z",
+  "path": "https://github.com/purringfish/grype-mirror-lol/releases/download/v6.1.10/vulnerability-db_v6.1.10_2026-12-01T00.28.55Z_1796106490.tar.zst",
+  "checksum": "sha256:5d7de3a261b5fe0c6d777dcdc669e72911b6fa37873d04aacdd3350d6f3abe7e"
 }
